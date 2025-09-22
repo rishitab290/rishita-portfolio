@@ -1,0 +1,49 @@
+[debug] [2025-09-22T20:08:11.881Z] ----------------------------------------------------------------------
+[debug] [2025-09-22T20:08:11.884Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\rishi\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2025-09-22T20:08:11.884Z] CLI Version:   14.17.0
+[debug] [2025-09-22T20:08:11.885Z] Platform:      win32
+[debug] [2025-09-22T20:08:11.885Z] Node Version:  v22.19.0
+[debug] [2025-09-22T20:08:11.885Z] Time:          Mon Sep 22 2025 13:08:11 GMT-0700 (Pacific Daylight Time)
+[debug] [2025-09-22T20:08:11.885Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-22T20:08:12.097Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-22T20:08:12.097Z] > authorizing via signed-in user (rishitab290@gmail.com)
+[debug] [2025-09-22T20:08:12.097Z] [iam] checking project job-internship-tracker for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-09-22T20:08:12.099Z] Checked if tokens are valid: true, expires at: 1758575265515
+[debug] [2025-09-22T20:08:12.099Z] Checked if tokens are valid: true, expires at: 1758575265515
+[debug] [2025-09-22T20:08:12.100Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/job-internship-tracker:testIamPermissions [none]
+[debug] [2025-09-22T20:08:12.100Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/job-internship-tracker:testIamPermissions x-goog-quota-user=projects/job-internship-tracker
+[debug] [2025-09-22T20:08:12.100Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/job-internship-tracker:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-09-22T20:08:12.288Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/job-internship-tracker:testIamPermissions 200
+[debug] [2025-09-22T20:08:12.288Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/job-internship-tracker:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-09-22T20:08:12.289Z] Checked if tokens are valid: true, expires at: 1758575265515
+[debug] [2025-09-22T20:08:12.289Z] Checked if tokens are valid: true, expires at: 1758575265515
+[debug] [2025-09-22T20:08:12.289Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/job-internship-tracker [none]
+[debug] [2025-09-22T20:08:12.636Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/job-internship-tracker 200
+[debug] [2025-09-22T20:08:12.636Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/job-internship-tracker {"projectId":"job-internship-tracker","projectNumber":"346187501673","displayName":"Job-Internship Tracker","name":"projects/job-internship-tracker","resources":{"hostingSite":"job-internship-tracker","realtimeDatabaseInstance":"job-internship-tracker-default-rtdb"},"state":"ACTIVE","etag":"1_ac4b146b-a960-458c-af0b-019806252598"}
+[info] 
+[info] === Deploying to 'job-internship-tracker'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2025-09-22T20:08:12.645Z] Checked if tokens are valid: true, expires at: 1758575265515
+[debug] [2025-09-22T20:08:12.645Z] Checked if tokens are valid: true, expires at: 1758575265515
+[debug] [2025-09-22T20:08:12.645Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/job-internship-tracker/versions [none]
+[debug] [2025-09-22T20:08:12.645Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/job-internship-tracker/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2025-09-22T20:08:13.466Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/job-internship-tracker/versions 200
+[debug] [2025-09-22T20:08:13.466Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/job-internship-tracker/versions {"name":"projects/346187501673/sites/job-internship-tracker/versions/70373f1ceb2e47e1","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[job-internship-tracker]: beginning deploy... 
+[info] i  hosting[job-internship-tracker]: found 235934 files in . 
+[debug] [2025-09-22T20:08:59.246Z] [hosting] uploading with 200 concurrency
+[debug] [2025-09-22T20:08:59.248Z] [hosting] hash cache [] not populated
+[debug] [2025-09-22T20:08:59.333Z] Error: EBUSY: resource busy or locked, open 'C:\Users\rishi\ntuser.dat.LOG2'
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-09-22T20:08:59.335Z] Error: EBUSY: resource busy or locked, open 'C:\Users\rishi\ntuser.dat.LOG1'
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-09-22T20:08:59.336Z] Error: EBUSY: resource busy or locked, open 'C:\Users\rishi\NTUSER.DAT'
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-09-22T20:08:59.345Z] Error: EISDIR: illegal operation on a directory, read
+[error] 
+[error] Error: An unexpected error has occurred.
