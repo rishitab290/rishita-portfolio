@@ -56,5 +56,5 @@ jobs:
         with:
           app-name: 'rishita-portfolio'
           slot-name: 'Production'
-          package: ./portfolio-website
+          package: .
           
