@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Rishita's Portfolio</title>
+    <title>Rishita Bonepalli — Portfolio</title>
     <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
@@ -19,12 +19,14 @@
 
 <!-- Hero Section -->
 <header class="hero">
-    <img src="images/scenic.jpg" alt="Scenic Picture">
     <div class="overlay">
         <h1>Rishita Bonepalli</h1>
-        <p>Contact:</p>
-        <p>425-659-0382</p>
-        <p>rishitab@outlook.com</p>
+        <p class="hero-subtitle">Data Analyst · Data Systems Engineer · AI &amp; Visualization Developer</p>
+        <p class="hero-contact">
+            Seattle, WA · +1 (425) 659-0382 ·
+            <a href="mailto:rishitab@outlook.com">rishitab@outlook.com</a> ·
+            <a href="https://www.linkedin.com/in/rishita-bonepalli" target="_blank" rel="noreferrer">linkedin.com/in/rishita-bonepalli</a>
+        </p>
     </div>
 </header>
 
@@ -33,14 +35,10 @@
     <section>
         <h2>About Me</h2>
         <p>
-            Hello!
-            <p>
-        I am Rishita Bonepalli, a 21 year old finishing up my Bachelor's degree at University of Washington, Bothell. I am currently
-        studying Bachelor's of Science in Data Visualization with a minor in Computer Science, graduating in 2026. I love traveling,
-        reading books, camping, cars (I don't know much but I'm learning), and just being out by the water. At first, I didn't know
-        what I wanted to do, tried out different classes like psychology, computer science, management information systems, but
-        finally after taking an introductory class, I found my passion for data science. I look forward to pursuing my career in
-        this field and learning a lot more!
+            Hello! I am Rishita Bonepalli, a University of Washington graduate with a Bachelor of Science in Data Visualization (June 2026).
+            I build end-to-end ETL pipelines, interactive Tableau and R Shiny dashboards, geospatial analyses, and full-stack Node.js/Next.js
+            and browser-native AI tools. Outside of data and software engineering, I enjoy traveling, reading books, camping, learning about cars,
+            and spending time by the water.
         </p>
     </section>
 
@@ -48,33 +46,99 @@
         <h2>Education</h2>
         <ul class="education-list">
             <li>
-                <strong>Henry M. Jackson High School (Mill Creek, WA):</strong>
-                <span class="years">2017 – 2021</span>
-                <span class="degree">High School Diploma</span>
+                <strong>University of Washington</strong> — Bachelor of Science in Data Visualization
+                <span class="years">Jun 2026</span>
             </li>
-
             <li>
-                <strong>Cascadia College (Bothell, WA):</strong>
-                <span class="years">2020 – 2021</span>
-                <span class="degree">Running Start</span><br>
-                <span class="years">2024 – 2025</span>
-                <span class="degree">Associate's Degree in Integrated Studies</span>
-            </li>
-
-            <li>
-                <strong>University of Washington, Bothell (Bothell, WA):</strong>
-                <span class="years">2021 – 2024</span>
-                <span class="degree">Bachelor's Degree</span><br>
-                <span class="years">2025 – 2026</span>
-                <span class="degree">Finish BS in Data Visualization, Minor in Computer Science</span>
+                <strong>Cascadia College</strong> — Associate in Integrated Studies
+                <span class="years">Mar 2025</span>
             </li>
         </ul>
+    </section>
+
+    <section>
+        <h2>Relevant Experience</h2>
+        <div class="experience-list">
+            <article class="card">
+                <div class="card-header">
+                    <h3>Data Analyst and AI Developer Intern</h3>
+                    <span class="years">Aug 2026 – Present</span>
+                </div>
+                <p class="company">Ekambond Matrimony Enterprise Services LLC</p>
+                <ul>
+                    <li>Eliminated ongoing LLM API costs while cutting onboarding friction across 90+ profile fields by engineering a browser-native AI voice parser (Web Speech API) that extracts and validates structured member data in real time.</li>
+                    <li>Strengthened search accuracy and member data privacy across 5 live partner portals by standardizing multi-attribute query filters, MySQL stored procedures, and session isolation within a 68-table schema.</li>
+                    <li>Reduced per-partner onboarding footprint by 90% across 5 live brands by migrating standalone portals onto a centralized, config-driven white-label architecture and supporting Microsoft Azure cloud deployments.</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <h3>Data Systems Engineering Intern</h3>
+                    <span class="years">Oct 2025 – Aug 2026</span>
+                </div>
+                <p class="company">MysticMind Data Solutions</p>
+                <ul>
+                    <li>Automated profile completeness scoring and daily engagement analytics across 9 MySQL tables by architecting 2 scheduled Node.js, TypeScript, and SQL pipelines powering live user retention metrics.</li>
+                    <li>Engineered an event-driven notification and Stripe billing data pipeline across 6 core user workflows using Express, MySQL, SMTP2GO, and Jest, ensuring reliable real-time account and payment state tracking.</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <h3>GIS Data Analyst</h3>
+                    <span class="years">Mar 2026 – Jun 2026</span>
+                </div>
+                <p class="company">City of Bothell</p>
+                <ul>
+                    <li>Served as primary liaison between the University of Washington Bothell team and the City of Bothell Planning Department to evaluate Washington E2SSB 6026 (effective June 2026) ground-floor commercial rules.</li>
+                    <li>Built a multi-step ArcGIS Pro spatial suitability pipeline across Bothell's commercial and mixed-use zones, removing environmental exclusions to map the 40% ground-floor commercial cap under E2SSB 6026.</li>
+                    <li>Delivered 6 geospatial maps (transit buffers, ACS rent cost burden, K-Means clustering across 52 census block groups) and a policy report handed off to city planners to inform redevelopment affecting Bothell residents.</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <h3>Qualitative Research Assistant</h3>
+                    <span class="years">Mar 2026 – Jun 2026</span>
+                </div>
+                <p class="company">University of Washington</p>
+                <ul>
+                    <li>Analyzed 150+ AI-generated versus human-created sports media posts and iteratively designed a multi-version standardized codebook adopted by faculty as the permanent framework for ongoing AI and digital media research.</li>
+                    <li>Partnered with researchers and faculty across 6 coding rounds to validate annotation criteria, reaching an 85% reliability score and ensuring repeatable, cross-study data consistency.</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <h3>Peer Facilitator – Introduction to Statistics</h3>
+                    <span class="years">Jan 2026 – Mar 2026</span>
+                </div>
+                <p class="company">University of Washington</p>
+                <ul>
+                    <li>Guided 40+ undergraduate students through in-class statistical computing labs in R and Excel (PivotTables), covering regression, hypothesis testing, and exploratory data analysis.</li>
+                    <li>Reviewed and edited lab assignments and instructional materials with the professor, troubleshooting code and helping students translate summary statistics into clear visualizations.</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <h3>Data Analyst</h3>
+                    <span class="years">Jun 2025 – Aug 2025</span>
+                </div>
+                <p class="company">Latino Educational Training Institute</p>
+                <ul>
+                    <li>Built automated ETL workflows in Python, SQL, R, and Excel to clean, validate, and normalize 10,000+ student and program records spanning enrollment, standardized test scores, attendance, and graduation.</li>
+                    <li>Identified extracurricular club participation as a key lever for student academic success and deployed an interactive Tableau dashboard to guide leadership grant writing and program strategy.</li>
+                </ul>
+            </article>
+        </div>
     </section>
 </main>
 
 <!-- Footer -->
 <footer>
-    <p>&copy; 2025 Rishita Bonepalli</p>
+    <p>&copy; 2026 Rishita Bonepalli</p>
 </footer>
 </body>
 </html>
