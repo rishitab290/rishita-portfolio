@@ -4,59 +4,66 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Rishita Bonepalli — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-<!-- Navigation -->
 <nav>
-    <h2>Rishita's Portfolio</h2>
+    <h2>Rishita Bonepalli</h2>
     <ul>
-        <li><a href="home.html">Home</a></li>
-        <li><a href="skills.html">Skills/Certifications</a></li>
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="skills.html">Skills &amp; Certifications</a></li>
         <li><a href="projects.html">Projects</a></li>
     </ul>
 </nav>
 
-<!-- Hero Section -->
 <header class="hero">
     <div class="overlay">
+        <p class="hero-eyebrow">Seattle, WA · Portfolio</p>
         <h1>Rishita Bonepalli</h1>
+        <div class="hero-divider"></div>
         <p class="hero-subtitle">Data Analyst · Data Systems Engineer · AI &amp; Visualization Developer</p>
         <p class="hero-contact">
-            Seattle, WA · +1 (425) 659-0382 ·
+            +1 (425) 659-0382 ·
             <a href="mailto:rishitab@outlook.com">rishitab@outlook.com</a> ·
             <a href="https://www.linkedin.com/in/rishita-bonepalli" target="_blank" rel="noreferrer">linkedin.com/in/rishita-bonepalli</a>
         </p>
     </div>
 </header>
 
-<!-- Main Content -->
 <main>
     <section>
+        <span class="section-kicker">Profile</span>
         <h2>About Me</h2>
-        <p>
-            Hello! I am Rishita Bonepalli, a University of Washington graduate with a Bachelor of Science in Data Visualization (June 2026).
-            I build end-to-end ETL pipelines, interactive Tableau and R Shiny dashboards, geospatial analyses, and full-stack Node.js/Next.js
-            and browser-native AI tools. Outside of data and software engineering, I enjoy traveling, reading books, camping, learning about cars,
-            and spending time by the water.
-        </p>
+        <div class="about-card">
+            <p>
+                Hello! I am Rishita Bonepalli, a University of Washington graduate with a Bachelor of Science in Data Visualization (June 2026).
+                I design and build end-to-end ETL pipelines, interactive Tableau and R Shiny dashboards, geospatial analyses, and full-stack
+                Node.js/Next.js and browser-native AI tools. Outside of data and software engineering, I enjoy traveling, reading books,
+                camping, learning about cars, and spending time by the water.
+            </p>
+        </div>
     </section>
 
     <section>
+        <span class="section-kicker">Academic Background</span>
         <h2>Education</h2>
         <ul class="education-list">
             <li>
-                <strong>University of Washington</strong> — Bachelor of Science in Data Visualization
+                <span><strong>University of Washington</strong> — Bachelor of Science in Data Visualization</span>
                 <span class="years">Jun 2026</span>
             </li>
             <li>
-                <strong>Cascadia College</strong> — Associate in Integrated Studies
+                <span><strong>Cascadia College</strong> — Associate in Integrated Studies</span>
                 <span class="years">Mar 2025</span>
             </li>
         </ul>
     </section>
 
     <section>
+        <span class="section-kicker">Career</span>
         <h2>Relevant Experience</h2>
         <div class="experience-list">
             <article class="card">
@@ -136,7 +143,6 @@
     </section>
 </main>
 
-<!-- Footer -->
 <footer>
     <p>&copy; 2026 Rishita Bonepalli</p>
 </footer>

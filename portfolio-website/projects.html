@@ -4,80 +4,80 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Projects — Rishita Bonepalli</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
 <nav>
-    <h2>Rishita's Portfolio</h2>
+    <h2>Rishita Bonepalli</h2>
     <ul>
         <li><a href="home.html">Home</a></li>
-        <li><a href="skills.html">Skills/Certifications</a></li>
-        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills &amp; Certifications</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
     </ul>
 </nav>
 
 <main>
-    <h2>Projects</h2>
-    <div class="project-grid">
-        <article class="project-card">
-            <h3>Employment Dashboard Project</h3>
-            <h4>Jan 2026 – Mar 2026 · R Shiny, Plotly, Posit Connect Cloud, Git/GitHub</h4>
-            <p>
-                <strong>What this project does &amp; why it matters:</strong>
-                Many industries face upcoming labor shortages as experienced workers retire, making it important for
-                planners, educators, and job seekers to see which occupations are aging fastest. Using 14 years of
-                U.S. Bureau of Labor Statistics (BLS) employment data (2011–2024), our team built an interactive web
-                dashboard to visualize workforce aging and project future retirement waves.
-            </p>
-            <ul>
-                <li><strong>Interactive Retirement Projections:</strong> Built the Retirement Projections module in R Shiny and Plotly so users can filter by specific occupations, toggle between total worker counts and percentage shares for ages 55+ and 65+, scrub a year slider, and view linear projection trend lines.</li>
-                <li><strong>Public Deployment &amp; Teamwork:</strong> Published the live dashboard on Posit Connect Cloud from RStudio and collaborated with a 6-person team via Git and GitHub to coordinate code updates across multiple dashboard tabs.</li>
-            </ul>
-        </article>
+    <section>
+        <span class="section-kicker">Selected Work</span>
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <article class="project-card">
+                <h3>Employment Dashboard Project</h3>
+                <h4>Jan 2026 – Mar 2026 · R Shiny, Plotly, Posit Connect Cloud, Git/GitHub</h4>
+                <p>
+                    <strong>What this project does &amp; why it matters:</strong>
+                    Many industries face upcoming labor shortages as experienced workers retire, making it important for
+                    planners, educators, and job seekers to see which occupations are aging fastest. Using 14 years of
+                    U.S. Bureau of Labor Statistics (BLS) employment data (2011–2024), our team built an interactive web
+                    dashboard to visualize workforce aging and project future retirement waves.
+                </p>
+                <ul>
+                    <li><strong>Interactive Retirement Projections:</strong> Built the Retirement Projections module in R Shiny and Plotly so users can filter by specific occupations, toggle between total worker counts and percentage shares for ages 55+ and 65+, scrub a year slider, and view linear projection trend lines.</li>
+                    <li><strong>Public Deployment &amp; Teamwork:</strong> Published the live dashboard on Posit Connect Cloud from RStudio and collaborated with a 6-person team via Git and GitHub to coordinate code updates across multiple dashboard tabs.</li>
+                </ul>
+            </article>
 
-        <article class="project-card">
-            <h3>City of Bothell E2SSB 6026 Geospatial Analysis</h3>
-            <h4>Mar 2026 – Jun 2026 · ArcGIS Pro, U.S. Census (ACS), WSDOT Transit Data, K-Means Clustering</h4>
-            <p>
-                <strong>Report:</strong>
-                <a href="files/Bothell_GIS_Project_Report.pdf" target="_blank" rel="noreferrer">View Full Report (PDF) ↗</a>
-            </p>
-            <p>
-                <strong>Background — What is E2SSB 6026?</strong>
-                In many cities, zoning rules require new apartment buildings in commercial areas to include street-level
-                retail storefronts—even when shops sit empty—driving up housing costs and blocking apartment construction.
-                Washington's new Engrossed Second Substitute Senate Bill (E2SSB) 6026 (effective June 11, 2026) prevents
-                cities from banning housing in business zones and caps mandatory ground-floor retail at 40% of eligible
-                commercial land, leaving the other 60% flexible for homes. Collaborating with the City of Bothell Planning
-                Department (BIS 442 A · June 5, 2026; with Obydah Jazaeri, Ankita Kamti, and Firdaus Thalib), we mapped
-                exactly how much buildable land Bothell has and where affordable, transit-connected housing is needed most.
-            </p>
-            <ul>
-                <li><strong>Finding True Buildable Land (Maps 1–3):</strong> We isolated all citywide business, Downtown, and Canyon Park mixed-use zones (<strong>1,887.18 gross acres</strong>), then subtracted ~<strong>680 acres</strong> of unbuildable or protected areas—steep slopes (40%+), landslide hazards, 2020 FEMA floodways, rivers, wetlands, shoreline zones, and Critical Aquifer Recharge Areas (protected groundwater zones). This revealed <strong>1,207.34 net developable acres</strong>, meaning Bothell can require ground-floor retail on at most <strong>482.94 acres</strong> (40%), leaving 725+ acres open for flexible housing.</li>
-                <li><strong>Measuring Transit Walkability &amp; Rent Pressure (Maps 4–5):</strong> Using WSDOT transit stop data, we drew quarter-mile (1,320-ft) walkability buffers and found that <strong>39 of 52</strong> neighborhood census block groups have nearby transit access. Using U.S. Census American Community Survey (ACS Table B25070) data, we mapped "rent cost burden"—households spending 30% or more of their income on rent, the federal HUD threshold for housing strain.</li>
-                <li><strong>Pinpointing Priority Neighborhoods (Map 6):</strong> Using K-Means clustering (an algorithm that groups neighborhoods with similar rent pressure, housing density, and transit access), we identified <strong>Downtown Bothell</strong> (Cluster 4) as the #1 priority for dense, transit-oriented affordable housing, and <strong>Canyon Park</strong> (Clusters 2 &amp; 4) as a key transitional mixed-use growth zone.</li>
-            </ul>
-        </article>
+            <article class="project-card">
+                <h3>City of Bothell E2SSB 6026 Geospatial Analysis</h3>
+                <h4>Mar 2026 – Jun 2026 · ArcGIS Pro, U.S. Census (ACS), WSDOT Transit Data, K-Means Clustering</h4>
+                <a class="project-link-btn" href="files/Bothell_GIS_Project_Report.pdf" target="_blank" rel="noreferrer">View Full Report (PDF) ↗</a>
+                <p>
+                    <strong>Background — What is E2SSB 6026?</strong>
+                    In many cities, zoning rules require new apartment buildings in commercial areas to include street-level
+                    retail storefronts—even when shops sit empty—driving up housing costs and blocking apartment construction.
+                    Washington's new Engrossed Second Substitute Senate Bill (E2SSB) 6026 (effective June 11, 2026) prevents
+                    cities from banning housing in business zones and caps mandatory ground-floor retail at 40% of eligible
+                    commercial land, leaving the other 60% flexible for homes. Collaborating with the City of Bothell Planning
+                    Department (BIS 442 A · June 5, 2026; with Obydah Jazaeri, Ankita Kamti, and Firdaus Thalib), we mapped
+                    exactly how much buildable land Bothell has and where affordable, transit-connected housing is needed most.
+                </p>
+                <ul>
+                    <li><strong>Finding True Buildable Land (Maps 1–3):</strong> We isolated all citywide business, Downtown, and Canyon Park mixed-use zones (<strong>1,887.18 gross acres</strong>), then subtracted ~<strong>680 acres</strong> of unbuildable or protected areas—steep slopes (40%+), landslide hazards, 2020 FEMA floodways, rivers, wetlands, shoreline zones, and Critical Aquifer Recharge Areas (protected groundwater zones). This revealed <strong>1,207.34 net developable acres</strong>, meaning Bothell can require ground-floor retail on at most <strong>482.94 acres</strong> (40%), leaving 725+ acres open for flexible housing.</li>
+                    <li><strong>Measuring Transit Walkability &amp; Rent Pressure (Maps 4–5):</strong> Using WSDOT transit stop data, we drew quarter-mile (1,320-ft) walkability buffers and found that <strong>39 of 52</strong> neighborhood census block groups have nearby transit access. Using U.S. Census American Community Survey (ACS Table B25070) data, we mapped "rent cost burden"—households spending 30% or more of their income on rent, the federal HUD threshold for housing strain.</li>
+                    <li><strong>Pinpointing Priority Neighborhoods (Map 6):</strong> Using K-Means clustering (an algorithm that groups neighborhoods with similar rent pressure, housing density, and transit access), we identified <strong>Downtown Bothell</strong> (Cluster 4) as the #1 priority for dense, transit-oriented affordable housing, and <strong>Canyon Park</strong> (Clusters 2 &amp; 4) as a key transitional mixed-use growth zone.</li>
+                </ul>
+            </article>
 
-        <article class="project-card">
-            <h3>Latino Youth in Washington: A Comparison</h3>
-            <h4>Jun 2025 – Aug 2025 · Python, SQL, R, Excel, Tableau</h4>
-            <p>
-                <strong>Dashboard:</strong>
-                <a href="https://public.tableau.com/app/profile/rishita.bonepalli/viz/LatinoYouthinWashingtonAComparison_17569482979930/EnrollmentDash#1" target="_blank" rel="noreferrer">View Interactive Tableau Project ↗</a>
-            </p>
-            <p>
-                <strong>What this project does &amp; why it matters:</strong>
-                The Latino Educational Training Institute (LETI) needed clear evidence to design after-school programs and
-                win grant funding supporting Latino students in grades 6–12 across Snohomish County (Everett, Marysville,
-                and Snohomish school districts).
-            </p>
-            <ul>
-                <li><strong>Cleaning &amp; Combining School Data:</strong> Built automated ETL (Extract, Transform, Load) scripts in Python, SQL, R, and Excel to standardize over <strong>10,000 student and program records</strong> covering enrollment, attendance, standardized test scores, behavioral violations, and graduation rates.</li>
-                <li><strong>Key Findings &amp; Impact:</strong> Our comparison revealed that disparities weren't just happening at entry or graduation—many Latino students were falling behind mid-journey—and identified extracurricular club participation as a strong driver of academic success. We delivered an interactive Tableau dashboard to help LETI leadership target interventions and support grant proposals.</li>
-            </ul>
-        </article>
-    </div>
+            <article class="project-card">
+                <h3>Latino Youth in Washington: A Comparison</h3>
+                <h4>Jun 2025 – Aug 2025 · Python, SQL, R, Excel, Tableau</h4>
+                <a class="project-link-btn" href="https://public.tableau.com/app/profile/rishita.bonepalli/viz/LatinoYouthinWashingtonAComparison_17569482979930/EnrollmentDash#1" target="_blank" rel="noreferrer">View Interactive Tableau Project ↗</a>
+                <p>
+                    <strong>What this project does &amp; why it matters:</strong>
+                    The Latino Educational Training Institute (LETI) needed clear evidence to design after-school programs and
+                    win grant funding supporting Latino students in grades 6–12 across Snohomish County (Everett, Marysville,
+                    and Snohomish school districts).
+                </p>
+                <ul>
+                    <li><strong>Cleaning &amp; Combining School Data:</strong> Built automated ETL (Extract, Transform, Load) scripts in Python, SQL, R, and Excel to standardize over <strong>10,000 student and program records</strong> covering enrollment, attendance, standardized test scores, behavioral violations, and graduation rates.</li>
+                    <li><strong>Key Findings &amp; Impact:</strong> Our comparison revealed that disparities weren't just happening at entry or graduation—many Latino students were falling behind mid-journey—and identified extracurricular club participation as a strong driver of academic success. We delivered an interactive Tableau dashboard to help LETI leadership target interventions and support grant proposals.</li>
+                </ul>
+            </article>
+        </div>
+    </section>
 </main>
 
 <footer>
